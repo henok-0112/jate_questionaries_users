@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@font-face {
+  font-family: tesfa;
+  src: url("/fonts/TESFA.TTF");
+}
+
+:root {
+  --color: #b80c00;
+}
+
+@theme {
+  --color-primary: #7d0800;
+  --color-primary-dark: #530601;
+  --color-primary-light: #b80c00;
+  --font-tesfa: tesfa;
+}
+
+.marquee {
+  width: 100%;
+  text-wrap: nowrap;
+  overflow: hidden;
+}
+
+.marquee span {
+  display: inline-block;
+  animation: 8s linear infinite marqueeanimation;
+}
+
+@media (max-width: 640px) {
+  .Toastify__toast-container {
+    width: 100vw !important;
+    padding: 0 12px;
+    box-sizing: border-box;
+  }
+
+  .Toastify__toast {
+    font-size: 14px;
+    padding: 10px 12px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+  }
+
+  .Toastify__toast-body {
+    margin: 0;
+    padding: 0;
+  }
+}
+
+@keyframes marqueeanimation {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
