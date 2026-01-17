@@ -5,13 +5,13 @@ import CreateQuestions from "./pages/CreateQuestions";
 import { Bounce, ToastContainer } from "react-toastify";
 import Questions from "./pages/Questions";
 import EditQuestion from "./pages/EditQuestion";
-import Modal from "react-modal";
-Modal.setAppElement("#root");
+import Modal from "./components/Modal";
 
 const App = () => {
   // const [modalOpen, setModalOpen] = ;
   return (
     <div className="h-screen flex flex-col">
+      <Modal />
       <Header />
       <Routes>
         <Route path="/" element={<Start />} />
